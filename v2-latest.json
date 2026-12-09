@@ -1,7 +1,7 @@
 {
-  "versionCode": 1605,
-  "versionName": "2.0.605",
+  "versionCode": 1607,
+  "versionName": "2.0.607",
   "notes": "Studioverwaltung und Finanzen: A Cockpit, B Controlling und C Kombination; verschlüsseltes Monatsarchiv fuer FN-Mitglieder, FN-Berichte, Stripe und MyFactura; Mitgliederakten mit Suche, Verträgen, Forderungen, Kontaktdaten und Import-Aenderungen; sicherer KI-Befehl zum Oeffnen einer Akte. Keine automatische FN-Live-Verbindung; Import nur manuell nach Anmeldung. MyFactura-Betraege werden nur bei bestandener Plausibilitaetspruefung angezeigt. Zahlungsverknuepfungen sind teilweise und keine Buchhaltungsvollstaendigkeit.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1605.apk",
-  "sha256": "d64e6dacf46216afdac06dad458b414d87d790e640593f3b8233c11ad8576e96"
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1607.apk",
+  "sha256": "be1b355669c64300c566352d913c4c4f4ee1dbb4cffc0e93bc6d6030db2c5ee5"
 }
