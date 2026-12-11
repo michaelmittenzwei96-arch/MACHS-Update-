@@ -1,7 +1,7 @@
 {
-  "versionCode": 1646,
-  "versionName": "2.0.646",
+  "versionCode": 1648,
+  "versionName": "2.0.648",
   "notes": "Eigene Club-Zugänge: getrennte Postfächer und farbige Studio-Auswahl für Aufgaben, Notizen und Kalender. E-Mail-Aktionen ausgeschrieben und neues Mikrofon-Widget. Ein gemeinsamer Update-Kanal für alle Konten.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1646.apk",
-  "sha256": "7ff5e9ac4c64052c58a3b170414118853c4dc1581f50d4daeefb0434d027659b"
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1648.apk",
+  "sha256": "2befb026f33f4bee5314594f23c95f34447d9b16d0975fcabeb7e80a2fd34e94"
 }
