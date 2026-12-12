@@ -1,7 +1,7 @@
 {
-  "versionCode": 1652,
-  "versionName": "2.0.652",
-  "notes": "Aufgaben: Status Offen, In Arbeit, Wartend und Erledigt mit Verlauf, abgeglichen mit der Zentrale. Termine: eigene Wiederholungsregeln (Abstand, Wochentage, Anzahl), einzelne Serientermine ändern oder absagen, mehrere Erinnerungen. Deine Daten, Einstellungen und Anmeldungen bleiben erhalten.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1652.apk",
-  "sha256": "30fe8a23faff6e14c8b188771f24c318ad8f5dfc6ced4b2388fd02487cb65360"
+  "versionCode": 1666,
+  "versionName": "2.0.666",
+  "notes": "Neu: Die App öffnet die MichaKopf-Zentrale direkt im Handyformat (einmal mit dem Zentrale-Passwort anmelden). Unten: Übersicht, Planer, KI, Projekte, Menü. Spracheingabe und Vorlesen bei der Assistentin, Abgleich mit der Zentrale alle paar Sekunden. Der klassische Planer bleibt über Einstellungen erreichbar. Deine Daten, Widgets, Erinnerungen und Anmeldungen bleiben erhalten.",
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1666.apk",
+  "sha256": "83f6b8e28bd7ee72292b10d8a57207352925314f38631c5136814122cd8b282a"
 }
