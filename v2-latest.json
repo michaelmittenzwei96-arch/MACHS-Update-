@@ -1,7 +1,7 @@
 {
-  "versionCode": 1666,
-  "versionName": "2.0.666",
+  "versionCode": 1668,
+  "versionName": "2.0.668",
   "notes": "Neu: Die App öffnet die MichaKopf-Zentrale direkt im Handyformat (einmal mit dem Zentrale-Passwort anmelden). Unten: Übersicht, Planer, KI, Projekte, Menü. Spracheingabe und Vorlesen bei der Assistentin, Abgleich mit der Zentrale alle paar Sekunden. Der klassische Planer bleibt über Einstellungen erreichbar. Deine Daten, Widgets, Erinnerungen und Anmeldungen bleiben erhalten.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1666.apk",
-  "sha256": "83f6b8e28bd7ee72292b10d8a57207352925314f38631c5136814122cd8b282a"
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1668.apk",
+  "sha256": "ba4e1cedb88ab7273285fb431ec5dbe6e2db2add721fc2d9a4ac8ae0c19dbac6"
 }
