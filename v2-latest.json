@@ -1,7 +1,7 @@
 {
-  "versionCode": 1677,
-  "versionName": "2.0.677",
-  "notes": "Neu: Der Update-Knopf ist immer erreichbar: oben das App-Symbol oder Menü › System › App & Updates. Dort siehst du installierte und neueste Version, kannst nach Updates suchen und direkt installieren. Neue, aufgeräumte Navigation mit 8 Bereichen (Start, Planer, Kommunikation, Projekte, Finanzen, KI-Zentrale, Wissen, System), unten Start, Planer, KI, Projekte, Menü. Deine Daten, Widgets, Erinnerungen und Anmeldungen bleiben erhalten.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1677.apk",
-  "sha256": "51e01d497e8df5baa012afcdc856478bae56c2aa5229522626f3f2a9bdcf9bbd"
+  "versionCode": 1680,
+  "versionName": "2.0.680",
+  "notes": "Neu: MichaKopf ONE FINAL. Echtes Sprachgespräch mit dem Hauptagenten: einmal auf den KI-Knopf tippen, sprechen, die Antwort wird vorgelesen und der Agent hört danach automatisch weiter. Tippen während des Vorlesens unterbricht, „Stopp“ oder der Knopf „Sprache stoppen“ beendet das Gespräch. Vertrauliches wie Kontonummern wird nicht vorgelesen. E-Mail-Verbindungen für alle fünf Postfächer in der Zentrale.",
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1680.apk",
+  "sha256": "b9674ce6ebd6d585a94a12927fe939c8a81be60469a70ef90179616ae30bd3e9"
 }
