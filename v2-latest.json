@@ -1,7 +1,7 @@
 {
-  "versionCode": 1680,
-  "versionName": "2.0.680",
+  "versionCode": 1682,
+  "versionName": "2.0.682",
   "notes": "Neu: MichaKopf ONE FINAL. Echtes Sprachgespräch mit dem Hauptagenten: einmal auf den KI-Knopf tippen, sprechen, die Antwort wird vorgelesen und der Agent hört danach automatisch weiter. Tippen während des Vorlesens unterbricht, „Stopp“ oder der Knopf „Sprache stoppen“ beendet das Gespräch. Vertrauliches wie Kontonummern wird nicht vorgelesen. E-Mail-Verbindungen für alle fünf Postfächer in der Zentrale.",
-  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1680.apk",
-  "sha256": "b9674ce6ebd6d585a94a12927fe939c8a81be60469a70ef90179616ae30bd3e9"
+  "apkUrl": "https://raw.githubusercontent.com/michaelmittenzwei96-arch/MACHS-Update-/main/machs-v1682.apk",
+  "sha256": "a2c977ef5700aa277d0ebf82ac950c30fd114ebbd36bd945bc1b6f44027e296b"
 }
